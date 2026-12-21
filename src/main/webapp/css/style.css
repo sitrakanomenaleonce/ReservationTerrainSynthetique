@@ -1,0 +1,206 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    margin: 0;
+    color: #1e293b;
+}
+
+.navbar {
+    background: #064e3b;
+    color: #fff;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 16px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.badge {
+    background: #047857;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-left: 12px;
+}
+
+.btn-in, .btn-out {
+    background: #059669;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.btn-out {
+    background: #dc2626;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.inline-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.inline-form input, .inline-form select {
+    margin: 0;
+    flex: 1 1 160px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background: #065f46;
+    color: #fff;
+}
+
+.btn {
+    background: #059669;
+    color: #fff;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #047857;
+}
+
+.btn-del {
+    background: #dc2626;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 0.9em;
+}
+
+.btn-del:hover {
+    background: #b91c1c;
+}
+
+.alert-err {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.alert-ok {
+    background: #dcfce7;
+    color: #166534;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+body.bg-terrains {
+    background: linear-gradient(rgba(6, 78, 59, 0.72), rgba(15, 23, 42, 0.78)),
+                url('../images/bg-synth.png') center center fixed;
+    background-size: cover;
+}
+
+body.bg-terrains h1 {
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Fond terrain de foot pour la page Auth (login.jsp) */
+body.bg-auth {
+    background: linear-gradient(rgba(15, 23, 42, 0.55), rgba(6, 78, 59, 0.65)),
+                url('../images/bg-auth.png') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+/* Effet verre léger sur les cartes de connexion/inscription */
+body.bg-auth .card {
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Fond ballon dynamique pour la page Réservations (reservations.jsp) */
+body.bg-reservations {
+    background: linear-gradient(rgba(15, 23, 42, 0.65), rgba(6, 78, 59, 0.72)),
+                url('../images/bg-res.png') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+body.bg-reservations h2 {
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+body.bg-reservations .card h2 {
+    color: #1e293b;
+    text-shadow: none;
+}
+
+body.bg-reservations .card,
+body.bg-reservations table {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
